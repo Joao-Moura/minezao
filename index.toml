@@ -49,24 +49,48 @@ file = "datapacks/afk display v1.1.14/pack.png"
 hash = "2edfea3a56ef637eb20ab2c24aeedb3fe8c757ff7c4df0f0cb2f48b2b6463400"
 
 [[files]]
+file = "datapacks/datapack-jombastico/data/jombas-texturas/painting_variant/azulao.json"
+hash = "e7e5e9ce9d91a2b25dc138fe091f06ed08666fa326a2bb79ae981d6ae45b6fec"
+
+[[files]]
 file = "datapacks/datapack-jombastico/data/jombas-texturas/painting_variant/gabrielcareca.json"
 hash = "0287ae4083ca93e583960f33e9fdc34f736599f2b2d345ff786240b2c032986a"
 
 [[files]]
+file = "datapacks/datapack-jombastico/data/jombas-texturas/painting_variant/jogadorcaro.json"
+hash = "3de8958870b96532e145dd77c3811d41223c5c44ab06053212d772c6f0192be0"
+
+[[files]]
 file = "datapacks/datapack-jombastico/data/jombas-texturas/painting_variant/jombacareca.json"
-hash = "6185c34d2239f574bf77368ca58a210891b2601429cb7ac11d81879e203a3faa"
+hash = "0bdab2859f52a7e828f4512fd8a117239c5ddc528ab697e80ffd60a9040054ad"
+
+[[files]]
+file = "datapacks/datapack-jombastico/data/jombas-texturas/painting_variant/vascainosafado.json"
+hash = "c5012087691d58bb29b422f5a8e9d8984bce718e4f1ea8af82f6a671c4498805"
+
+[[files]]
+file = "datapacks/datapack-jombastico/data/jombas-texturas/recipe/azulao.json"
+hash = "edf0cbf39daf57537ded9bd7eb04ef9d0bd6c87da2044a81901da4668f4ad38f"
 
 [[files]]
 file = "datapacks/datapack-jombastico/data/jombas-texturas/recipe/gabrielcareca.json"
 hash = "8a33319396dad903aaef6a3d17e900f6fd4b06dc42ee2c15d38f97a49da86855"
 
 [[files]]
+file = "datapacks/datapack-jombastico/data/jombas-texturas/recipe/jogadorcaro.json"
+hash = "0933a20210aa3d3d962039f6766560092d3b88a612b678a29a6af76ed7e9424f"
+
+[[files]]
 file = "datapacks/datapack-jombastico/data/jombas-texturas/recipe/jombacareca.json"
 hash = "8606af3a3aeedbba62e86c966ae4f58fca1e2cc87a2e702ed657371a30c82e36"
 
 [[files]]
+file = "datapacks/datapack-jombastico/data/jombas-texturas/recipe/vascainosafado.json"
+hash = "ad6a5634b2e3303628deed48fe99d56499483b9f9a5d6892c773c5bf2d9555d9"
+
+[[files]]
 file = "datapacks/datapack-jombastico/data/minecraft/tags/painting_variant/placeable.json"
-hash = "96460123baea340d7a9d49d002705ef5672280887dbab15d3d1dc5e1277f30a3"
+hash = "ac744cc69ae1a4a110e5738d4e316b22a4e89355803c6db8abe5ea70e6c81abf"
 
 [[files]]
 file = "datapacks/datapack-jombastico/pack.mcmeta"

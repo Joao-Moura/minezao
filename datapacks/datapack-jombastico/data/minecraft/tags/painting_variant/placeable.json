@@ -1,7 +1,10 @@
 {
   "replace": false,
   "values": [
+    "jombas-texturas:azulao",
     "jombas-texturas:gabrielcareca",
-    "jombas-texturas:jombacareca"
+    "jombas-texturas:jogadorcaro",
+    "jombas-texturas:jombacareca",
+    "jombas-texturas:vascainosafado"
   ]
 }

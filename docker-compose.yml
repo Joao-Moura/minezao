@@ -20,7 +20,7 @@ services:
       # Packs
       MODRINTH_MODPACK: "/dist/minezao.mrpack"
       RESOURCE_PACK: "https://raw.githubusercontent.com/Joao-Moura/minezao/main/dist/textura-jombastica.zip"
-      RESOURCE_PACK_SHA1: "003338690e662a479abc5535a82cc0db29386a27"
+      RESOURCE_PACK_SHA1: "3161f960444b8051e938866bec6967abb59a562a"
       RESOURCE_PACK_ENFORCE: "TRUE"
 
       # Configurações
