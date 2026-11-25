@@ -53,12 +53,20 @@ file = "datapacks/datapack-jombastico/data/jombas-texturas/painting_variant/gabr
 hash = "0287ae4083ca93e583960f33e9fdc34f736599f2b2d345ff786240b2c032986a"
 
 [[files]]
+file = "datapacks/datapack-jombastico/data/jombas-texturas/painting_variant/jombacareca.json"
+hash = "6185c34d2239f574bf77368ca58a210891b2601429cb7ac11d81879e203a3faa"
+
+[[files]]
 file = "datapacks/datapack-jombastico/data/jombas-texturas/recipe/gabrielcareca.json"
 hash = "8a33319396dad903aaef6a3d17e900f6fd4b06dc42ee2c15d38f97a49da86855"
 
 [[files]]
+file = "datapacks/datapack-jombastico/data/jombas-texturas/recipe/jombacareca.json"
+hash = "8606af3a3aeedbba62e86c966ae4f58fca1e2cc87a2e702ed657371a30c82e36"
+
+[[files]]
 file = "datapacks/datapack-jombastico/data/minecraft/tags/painting_variant/placeable.json"
-hash = "87f2137ced4beed7452c14feec8682bc1c08f1ac7a07c868e6f06483ff6a997b"
+hash = "96460123baea340d7a9d49d002705ef5672280887dbab15d3d1dc5e1277f30a3"
 
 [[files]]
 file = "datapacks/datapack-jombastico/pack.mcmeta"
