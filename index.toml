@@ -914,55 +914,45 @@ hash = "3a58298ce6535db0207964eb57d6e3297ec7b29c400b965582a73550b334c057"
 
 [[files]]
 file = "mods/audioplayer.pw.toml"
-hash = "d9b10fe3ffd937ca0556f7b080647ae99ed25bae5ac5d2c6a93e856b251ca07c"
+hash = "fad7f5e141f4e44f8356c55d9d55f3661dc79ba92a1a073396ed00ac65d7926f"
 metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "584dd7457a612ddbbeb429fc4dc2b153807f2538423fd16cae1b92b6274ad296"
+hash = "09e14e0a26945c1da65cdc6be13cdc2d634ff8a68afcf2339279e347be267072"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "717d8ac591dba59be4767a179e1359747561e54ccfcac42161fd6bf54339a78b"
+hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
 metafile = true
 
 [[files]]
 file = "mods/datapack-injector.pw.toml"
-hash = "67c1fc85b89261af425055417fe6e85e4981b7d61662fe4f79d50a734e9738da"
+hash = "029904a505926acc31599e282e125fb5ef5c9baf15d38b0280fa599e1a8e6195"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "0345fbfa8542b5ec84535fe2aff0f5cc4e801ecc337f926d4e2310b53f458569"
-metafile = true
-
-[[files]]
-file = "mods/fabricexporter.pw.toml"
-hash = "72ae6eb9cba7f83a180c05a9c450beb4b8fb331154042f085692d5d8a6d4d9f2"
+hash = "dba3b233ae8f967a94f5a3a0db984cbb8f5e6322aed789a4cc26654377c781d3"
 metafile = true
 
 [[files]]
 file = "mods/inhabitor.pw.toml"
-hash = "4e196cf2189a8a1ceb083b66861624ad9c1cf6948feb761d5340419c3f9ceabb"
+hash = "644a2a94da24292d009bbcd9c133c3852659552933a1eb56643896f841475e4c"
 metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "84957275e9dc6f07f4244ce3303536e3d73b0e72eb1696ccd024168a52c29c98"
+hash = "4906072aba45ef0bacdba28be961e73bbcbd4fc66b28365f548e70a998fbeaa1"
 metafile = true
 
 [[files]]
 file = "mods/sha1runtime.pw.toml"
-hash = "9a325a6dfe6ae84c34b579885520ecceb7a01cbc9bf18c95860b6dfb305b5022"
+hash = "f4adb385a5c681bbb090f17048bf350b1e0ed54dfe6e9578370fce27cb2af3fb"
 metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "a19b53fe58097d382ec4c9468fb2a7411a627c4bf46d610a4a99e3e05cd027fa"
-metafile = true
-
-[[files]]
-file = "mods/spark.pw.toml"
-hash = "2520b331c2b0eb582b448c4ebf1a73d66d42184acc2d74912baef4140e05ee9b"
+hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
 metafile = true

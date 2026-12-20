@@ -1,13 +1,13 @@
 name = "Inhabitor"
-filename = "inhabitor-fabric-1.21.10-1.0.7.jar"
+filename = "inhabitor-fabric-1.0.7+26.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/NSBscIsQ/versions/4xFsGrTc/inhabitor-fabric-1.21.10-1.0.7.jar"
+url = "https://cdn.modrinth.com/data/NSBscIsQ/versions/yZTz0qqb/inhabitor-fabric-1.0.7%2B26.4.jar"
 hash-format = "sha512"
-hash = "180d22d5d63529098c6e8d199364b32374c567c91bbc4416855810a9eec4a73003151c806a72eefc3ba565d7aa3aaa7f067cf99d6a7928a9bb9717c1e16ad964"
+hash = "fc6a101520513a9e120102f2f2c7c1b30446b3745937e6edaa724466ac8e4868cec69a6475e2da859841795a4b95e8c169bf267c274c6f26562a890742f83452"
 
 [update]
 [update.modrinth]
 mod-id = "NSBscIsQ"
-version = "4xFsGrTc"
+version = "yZTz0qqb"

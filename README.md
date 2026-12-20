@@ -1,6 +1,6 @@
 # Minezao
 
-Servidor de Minecraft **Fabric 1.21.10** gerenciado com [packwiz](https://packwiz.infra.link/),
+Servidor de Minecraft **Fabric 26.4.1** gerenciado com [packwiz](https://packwiz.infra.link/),
 empacotado em Docker e implantado automaticamente numa VPS via GitHub Actions.
 
 Este repositório funciona como um **template** de servidor moddado: a lista de mods, os
@@ -9,9 +9,9 @@ datapacks, o resourcepack e a infraestrutura de deploy vivem versionados aqui, e
 
 | | |
 |---|---|
-| Minecraft | `1.21.10` |
+| Minecraft | `26.4.1` |
 | Loader | Fabric `0.20.1` |
-| Java | 21 |
+| Java | 25 |
 | Gerenciamento de mods | packwiz → `.mrpack` (formato Modrinth) |
 | Hospedagem | Docker Compose (`itzg/minecraft-server`) |
 | Deploy | GitHub Actions → SSH na VPS |
@@ -45,7 +45,7 @@ Todos gerenciados via packwiz (origem Modrinth, com hash verificado):
 - **Simple Voice Chat** — chat de voz (porta UDP `24454`)
 - **AudioPlayer** — discos/áudio customizado
 - **Datapack Injector**, **Inhabitor** — suporte a datapacks e simulação de chunks
-- **Spark**, **Fabric Exporter**, **SHA1 Runtime** — profiling e utilitários
+- **SHA1 Runtime** — utilitário de hash em runtime
 
 Cada mod é um arquivo `mods/<nome>.pw.toml`. Para atualizar as versões, use o packwiz
 (veja abaixo) — não edite as URLs/hashes à mão.
